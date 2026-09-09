@@ -24,9 +24,9 @@ This project is an attempt to build a fully open hardware, firmware, and softwar
 spin-coater/
 ├── hardware/
 │   ├── schematics/          # KiCad schematic files
-│   └── cad/                 # Mechanical CAD files (chuck, enclosure)
+│   └── cad/                 # Mechanical CAD files
 ├── docs/
-│   ├── bom/                 # Bill of materials (in progress)
+│   ├── bom/                 
 │   ├── circuit_design_notes.md
 │   └── mechanical_design_notes.md
 └── README.md
