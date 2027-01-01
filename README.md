@@ -145,7 +145,9 @@ The main firmware functions include:
 
 The Version 1 mechanical assembly provides a platform for developing and experimentally validating the electronic control system without the additional complexity of an integrated vacuum chuck.
 
-<!-- Insert CAD model and mechanical assembly photographs here. -->
+<p align="center">
+  <img src="docs/images/V1Cad.png" width="70%" />
+</p>
 
 ### Experimental Characterization
 
