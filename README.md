@@ -71,10 +71,12 @@ The custom controller PCB is intended to consolidate the control electronics, di
 </p>
 
 #### Controller PCB
+<p align="center">
+  <img src="docs/images/PCBSchematic.png" width="70%" />
+</p>
 
 <p align="center">
-  <img src="docs/images/PCBSchematic.png" width="45%" />
-  <img src="docs/images/PCBRender.png" width="45%" />
+  <img src="docs/images/PCBRender.png" width="70%" />
 </p>
 
 ### Closed-Loop Motor Control
