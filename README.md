@@ -1,6 +1,6 @@
 # Open-Source Spin Coater
 
-A low-cost, open-source spin coater developed for thin-film deposition, experimental nanofabrication, and materials research, featuring closed-loop rotational speed control and a modular hardware architecture.
+A low-cost, open-source spin coater developed for thin-film deposition, experimental nanofabrication, and materials research.
 
 ## Overview
 
