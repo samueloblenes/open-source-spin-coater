@@ -131,7 +131,15 @@ The interface allows the operator to:
 - Adjust the target rotational speed.
 - Request a stop.
 
-<!-- Insert photographs of the LCD interface here. -->
+<p align="center">
+  <img src="docs/images/LCDload.jpg" width="45%" />
+  <img src="docs/images/LCDset.jpg" width="45%" />
+</p>
+
+<p align="center">
+  <img src="docs/images/LCDadjust.jpg" width="45%" />
+  <img src="docs/images/LCDstoping.jpg" width="45%" />
+</p>
 
 ### Firmware
 
