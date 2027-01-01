@@ -17,17 +17,6 @@ The primary design objectives are:
 - Comprehensive documentation to support reproduction and further development.
 - Experimental characterization of speed control and thin-film deposition performance.
 
-## Development Status
-
-| Version | Description | Status |
-| :--- | :--- | :--- |
-| V1 | Non-vacuum spin coater and closed-loop motor controller | Prototype developed; characterization pending |
-| V2 | Spin coater with an integrated vacuum-chuck assembly | Preliminary mechanical design; not yet built |
-
-Version 1 focuses on developing and validating the electronic control system and firmware. Version 2 builds upon this platform by introducing vacuum-assisted substrate retention.
-
----
-
 ## Version 1 — Spin Coater Prototype
 
 Version 1 is a simplified spin coater platform intended to establish the electronic architecture, motor control system, and user interface before introducing the additional mechanical complexity of a vacuum chuck.
@@ -43,7 +32,6 @@ Version 1 is a simplified spin coater platform intended to establish the electro
 - Adjustable RPM setpoint through a rotary encoder.
 - 16×2 LCD displaying measured and target rotational speeds.
 - Custom controller PCB under development.
-- Modular connections for external peripherals.
 
 ### System Architecture
 
@@ -156,10 +144,7 @@ The main firmware functions include:
 - Motor command generation.
 - Processing of ESC-derived speed feedback.
 - Closed-loop speed regulation.
-- Diagnostic logging.
 - Motor start and stop management.
-
-Additional development includes controller tuning, verification of fault handling, and validation of the firmware against the final mechanical and electronic assembly.
 
 ### Mechanical Design
 
@@ -184,12 +169,6 @@ The performance of the spin coater will be evaluated through a series of control
 | Run-to-run repeatability | Pending characterization |
 | Film thickness and uniformity | Pending characterization |
 | Total system cost | Pending final BOM |
-
-#### RPM Accuracy
-
-Rotational speed measurements obtained from the ESC will be compared against an independent optical tachometer to evaluate measurement accuracy across the validated operating range.
-
-<!-- Insert RPM accuracy plot here. -->
 
 #### Closed-Loop Step Response
 
@@ -239,7 +218,7 @@ The second development stage introduces a vacuum-assisted substrate retention sy
 
 The proposed design incorporates a vacuum chuck, rotating assembly, coating chamber, and external vacuum connection within a compact enclosure.
 
-The vacuum system is intended to retain the substrate on the rotating chuck without requiring conventional mechanical clamps.
+The vacuum system is intended to retain the substrate on the rotating chuck without requiring mechanical clamps.
 
 <p align="center">
   <img src="docs/images/spin%20coater%20preliminary%20design.png" width="75%" alt="Preliminary vacuum-chuck spin coater CAD model" />
@@ -276,28 +255,6 @@ The actual retention capability depends on the vacuum seal, substrate geometry, 
 <p align="center">
   <em>Figure 2. Cross-sectional view of the preliminary vacuum-chuck mechanical assembly.</em>
 </p>
-
-The proposed mechanical design includes:
-
-- Vacuum-assisted substrate retention.
-- Bearing-supported rotating assembly.
-- Integrated motor mounting.
-- External vacuum connection.
-- Coating chamber and protective enclosure.
-- Integration with the Version 1 electronic control platform.
-
-### Remaining Design Considerations
-
-Further mechanical development will address:
-
-- Vacuum sealing and leakage.
-- Reliability of the rotating vacuum interface.
-- Chuck concentricity, balance, and runout.
-- Substrate retention and vacuum monitoring.
-- Chemical compatibility of mechanical components.
-- Integration of guarding and fault protection.
-- Manufacturing tolerances and assembly.
-- Experimental validation of the mechanical assembly.
 
 The Version 2 CAD models are design concepts and should not be interpreted as a validated, ready-to-use mechanical design.
 
@@ -358,7 +315,7 @@ Design files and documentation will be added progressively as the project develo
 - [x] Closed-loop motor controller prototype
 - [ ] Finalize and verify custom PCB design
 - [ ] Manufacture and assemble controller PCB
-- [ ] Complete mechanical assembly and guarding
+- [ ] Complete mechanical assembly
 - [ ] Validate rotational speed accuracy
 - [ ] Characterize controller transient response
 - [ ] Characterize steady-state speed stability
@@ -385,7 +342,7 @@ Design files and documentation will be added progressively as the project develo
 
 High-speed rotating components, unsecured substrates, electrical systems, and coating chemicals present potential hazards.
 
-Operation requires appropriate mechanical containment, secure substrate retention, an independent power cutoff, and suitable chemical handling controls.
+Operation requires appropriate mechanical containment, secure substrate retention, and suitable chemical handling controls.
 
 Firmware-based stopping and fault detection are not substitutes for physical safety measures.
 
