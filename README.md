@@ -22,8 +22,8 @@ The primary design objectives are:
 Version 1 is a simplified spin coater platform intended to establish the electronic architecture, motor control system, and user interface before introducing the additional mechanical complexity of a vacuum chuck.
 
 <p align="center">
-  <img src="docs/images/Prototypelid.png" width="45%" />
-  <img src="docs/images/Prototype.png" width="45%" />
+  <img src="docs/images/Prototypelid.jpg" width="45%" />
+  <img src="docs/images/Prototype.jpg" width="45%" />
 </p>
 
 ### Features
