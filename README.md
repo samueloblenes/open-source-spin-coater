@@ -26,16 +26,6 @@ Version 1 is a simplified spin coater platform intended to establish the electro
   <img src="docs/images/Prototype.jpg" width="45%" />
 </p>
 
-### Features
-
-- Raspberry Pi Pico (RP2040) microcontroller.
-- Brushless DC motor driven by an electronic speed controller (ESC).
-- ESC telemetry for rotational speed feedback.
-- Closed-loop PID motor speed control.
-- Adjustable RPM setpoint through a rotary encoder.
-- 16×2 LCD displaying measured and target rotational speeds.
-- Custom controller PCB under development.
-
 ### System Architecture
 
 The system consists of three main subsystems: power distribution, motor control, and the user interface.
