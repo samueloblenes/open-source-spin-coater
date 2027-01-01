@@ -73,7 +73,11 @@ The custom controller PCB is intended to consolidate the control electronics, di
 
 #### System Schematic
 
-<!-- Insert system schematic here. -->
+<p align="center">
+  <img src="docs/images/system.png" width="70%" />
+  <br>
+  <em>Figure 1. Assembled spin coater prototype.</em>
+</p>
 
 #### Controller PCB
 
